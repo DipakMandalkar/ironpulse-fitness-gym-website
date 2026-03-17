@@ -1,0 +1,8 @@
+packages:
+  "framer-motion": "For page transitions and energetic scroll animations"
+  "clsx": "Utility for conditionally joining class names"
+  "tailwind-merge": "Utility for merging tailwind classes without conflicts"
+
+notes:
+  - This is a frontend-only static site presentation as requested.
+  - The default theme is forced to dark mode to match the IronPulse aesthetic.
